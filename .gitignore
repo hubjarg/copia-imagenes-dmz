@@ -1,0 +1,12 @@
+# Llaves: nunca al repositorio
+lector
+lector.pub
+*.ppk
+*.pem
+ssh_host_*
+
+# Archivos que crean los scripts en los servidores
+registros/
+copiar-imagenes.txt
+*.respaldo
+*.respaldo.xml

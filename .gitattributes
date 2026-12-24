@@ -1,0 +1,2 @@
+# Los scripts llevan UTF-8 con BOM y CRLF: Windows PowerShell 5.1 lee mal los acentos sin BOM
+*.ps1 text eol=crlf
